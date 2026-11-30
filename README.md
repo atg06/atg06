@@ -30,6 +30,7 @@ Zero dependencies, Python 3.9+, tested, MIT licensed.
 | [headercheck](https://github.com/atg06/headercheck) | Checks a website's HTTP security headers and suggests fixes |
 | [passkit](https://github.com/atg06/passkit) | Password strength checker and secure random password generator |
 | [permcheck](https://github.com/atg06/permcheck) | Finds world-writable files and loose private-key permissions (POSIX) |
+| [sshdlint](https://github.com/atg06/sshdlint) | Offline hardening checker for OpenSSH `sshd_config`: weak settings with severity and line number |
 
 ### [config-audit-tools](https://github.com/atg06/config-audit-tools)
 
