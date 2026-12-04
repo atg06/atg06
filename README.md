@@ -44,6 +44,8 @@
 
 All projects are MIT licensed and ship with tests.
 
+> **Install only from GitHub.** I have no npm or PyPI account, so none of these tools is published there. A package with the same name on npm or PyPI is not mine. Each README shows how to install straight from its GitHub repository.
+
 ### 🎯 Current focus
 
 - **Social engineering defense:** phishing triage, email authentication (SPF, DKIM, DMARC)
