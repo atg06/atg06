@@ -7,6 +7,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
@@ -15,19 +16,31 @@
 
 ---
 
-### 🔧 Tools
+### 🔧 Security tools
 
 | Project | What it does |
 |---|---|
 | [**sshdlint**](https://github.com/atg06/sshdlint) | Finds weak settings in an OpenSSH server config, with severity and line number |
+| [**sudoerslint**](https://github.com/atg06/sudoerslint) | Offline sudoers risk checker: finds NOPASSWD ALL, shell-escape commands and risky Defaults |
 | [**leakwatch**](https://github.com/atg06/leakwatch) | Finds hardcoded secrets (API keys, tokens, private keys) and redacts them in the output |
-| [**config-audit-tools**](https://github.com/atg06/config-audit-tools) | Read-only checks for risky git, SSH and npm settings, email spoofing records, disguised files and lookalike domains |
+| [**config-audit-tools**](https://github.com/atg06/config-audit-tools) | Read-only checks for risky git, SSH and npm settings, email spoofing records, disguised files, lookalike domains and risky inbox rules |
 | [**headercheck**](https://github.com/atg06/headercheck) | Checks a website's HTTP security headers and suggests fixes |
 | [**hashwatch**](https://github.com/atg06/hashwatch) | Saves SHA-256 baselines and detects changed files |
 | [**permcheck**](https://github.com/atg06/permcheck) | Finds world-writable files and loose private-key permissions |
 | [**passkit**](https://github.com/atg06/passkit) | Checks password strength and generates secure passwords |
 | [**envdiff**](https://github.com/atg06/envdiff) | Compares `.env` files and reports missing or extra keys |
 | [**security-skills**](https://github.com/atg06/security-skills) | Claude skills for phishing triage, leaked-secret response, suspicious-file triage and more |
+
+### 🧰 Other tools
+
+| Project | What it does |
+|---|---|
+| [**atg-panel**](https://github.com/atg06/atg-panel) | Windows system monitor panel with an in-game overlay, second-monitor and phone views |
+| [**backup-proof**](https://github.com/atg06/backup-proof) | Checks that a backup really restores: sample restore, compare and a plain verdict |
+| [**undo-ai**](https://github.com/atg06/undo-ai) | Undo button for AI tools that edit your files: snapshot, plain-language change report, one-command restore |
+| [**token-diet**](https://github.com/atg06/token-diet) | Shrinks web pages, logs and JSON before they go to an AI model: fewer tokens, same meaning |
+| [**excel-explain**](https://github.com/atg06/excel-explain) | Explains in plain language what changed between two Excel, Word or CSV files, cell by cell |
+| [**einvoice-bridge**](https://github.com/atg06/einvoice-bridge) | Reads, checks and converts e-invoices between Turkey's e-Fatura (UBL-TR) and Peppol BIS 3.0 |
 
 All projects are MIT licensed and ship with tests.
 
