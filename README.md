@@ -31,16 +31,21 @@
 | [**envdiff**](https://github.com/atg06/envdiff) | Compares `.env` files and reports missing or extra keys |
 | [**security-skills**](https://github.com/atg06/security-skills) | Claude skills for phishing triage, leaked-secret response, suspicious-file triage and more |
 
-### 🧰 Other tools
+### 🧰 Everyday tools
 
 | Project | What it does |
 |---|---|
-| [**atg-panel**](https://github.com/atg06/atg-panel) | Windows system monitor panel with an in-game overlay, second-monitor and phone views |
 | [**backup-proof**](https://github.com/atg06/backup-proof) | Checks that a backup really restores: sample restore, compare and a plain verdict |
 | [**undo-ai**](https://github.com/atg06/undo-ai) | Undo button for AI tools that edit your files: snapshot, plain-language change report, one-command restore |
 | [**token-diet**](https://github.com/atg06/token-diet) | Shrinks web pages, logs and JSON before they go to an AI model: fewer tokens, same meaning |
 | [**excel-explain**](https://github.com/atg06/excel-explain) | Explains in plain language what changed between two Excel, Word or CSV files, cell by cell |
 | [**einvoice-bridge**](https://github.com/atg06/einvoice-bridge) | Reads, checks and converts e-invoices between Turkey's e-Fatura (UBL-TR) and Peppol BIS 3.0 |
+
+### 🖥️ Apps
+
+| Project | What it does |
+|---|---|
+| [**atg-panel**](https://github.com/atg06/atg-panel) | Windows system monitor panel with an in-game overlay, second-monitor and phone views |
 
 All projects are MIT licensed and ship with tests.
 
