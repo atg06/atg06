@@ -31,6 +31,23 @@
 | [**envdiff**](https://github.com/atg06/envdiff) | Compares `.env` files and reports missing or extra keys |
 | [**security-skills**](https://github.com/atg06/security-skills) | Claude skills for phishing triage, leaked-secret response, suspicious-file triage and more |
 
+### 🔬 Scanners and developer tools
+
+| Project | What it does |
+|---|---|
+| [**zirh**](https://github.com/atg06/zirh) | Offline, template-driven security scanner for repos, CI/CD, containers, IaC and AI-agent configs |
+| [**kalkan**](https://github.com/atg06/kalkan) | Rule-based offline scanner for secrets, infrastructure mistakes and risky dependencies |
+| [**nobetci**](https://github.com/atg06/nobetci) | YAML-template security posture audit tool shipped as one Go binary |
+| [**vigil**](https://github.com/atg06/vigil) | Single-binary Go security assessment tool with scope-enforced network commands |
+| [**promptlint**](https://github.com/atg06/promptlint) | ESLint for LLM prompts: offline linter for ambiguity and injection-prone templates |
+| [**probemcp**](https://github.com/atg06/probemcp) | Test runner and conformance checker for MCP servers |
+| [**ctxforge**](https://github.com/atg06/ctxforge) | Query-aware, token-budgeted context packer for LLMs |
+| [**agentbisect**](https://github.com/atg06/agentbisect) | git bisect for AI coding-agent sessions: find the edit that broke your tests |
+| [**whoflaked**](https://github.com/atg06/whoflaked) / [**flakeproof**](https://github.com/atg06/flakeproof) | Find flaky tests, the test that breaks them, and quarantine them |
+| [**gitseismo**](https://github.com/atg06/gitseismo) / [**strata**](https://github.com/atg06/strata) | Hotspots, hidden coupling and knowledge risk in git history; one offline HTML report |
+| [**spectrace**](https://github.com/atg06/spectrace) / [**firstglance**](https://github.com/atg06/firstglance) | Trace requirement IDs to code and tests; audit your README like a first-time visitor |
+| [**atg-docdiff**](https://github.com/atg06/atg-docdiff) | git diff for Excel, Word and PowerPoint |
+
 ### 🧰 Everyday tools
 
 | Project | What it does |
@@ -45,9 +62,9 @@
 
 | Project | What it does |
 |---|---|
-| [**atg-panel**](https://github.com/atg06/atg-panel) | Windows system monitor panel with an in-game overlay, second-monitor and phone views |
+| [**atg-panel**](https://github.com/atg06/atg-panel) | Windows system monitor panel with an in-game overlay, second-monitor and phone views, as a native desktop app |
 
-All projects are MIT licensed and ship with tests.
+All projects are open source (the licence is stated in each repository) and ship with tests. Everything runs locally: no telemetry, no data leaves your machine.
 
 > **Install only from GitHub.** I have no npm or PyPI account, so none of these tools is published there. A package with the same name on npm or PyPI is not mine. Each README shows how to install straight from its GitHub repository.
 
